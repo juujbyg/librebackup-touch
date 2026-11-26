@@ -1,0 +1,22 @@
+BEGIN:VCARD
+VERSION:3.0
+UID:test-contact-ana
+FN:Ana Test
+N:Test;Ana;;;
+TEL;TYPE=CELL:+1 555 010 001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Bruno Test
+N:Test;Bruno;;;
+TEL;TYPE=CELL:555010002
+EMAIL:bruno@example.invalid
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+FN:Carla Test
+N:Test;Carla;;;
+TEL;CELL:+1555010003
+NOTE:a long note that is folded over
+  two lines
+END:VCARD

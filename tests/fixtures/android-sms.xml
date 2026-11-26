@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!--File Created By SMS Backup & Restore (synthetic test data, fake numbers)-->
+<smses count="7" backup_set="00000000-0000-0000-0000-000000000000" backup_date="1709300000000" type="full">
+  <sms protocol="0" address="+1 555 010 001" date="1709287200000" type="1" subject="null" body="Hello" toa="null" sc_toa="null" service_center="null" read="1" status="-1" locked="0" date_sent="1709287199000" sub_id="1" readable_date="1 mar 2024 11:00:00" contact_name="(Unknown)" />
+  <sms protocol="0" address="+1555010001" date="1709287320000" type="2" subject="null" body="Ça va&#10;tout va bien?" toa="null" sc_toa="null" service_center="null" read="1" status="-1" locked="0" date_sent="0" sub_id="1" readable_date="1 mar 2024 11:02:00" contact_name="(Unknown)" />
+  <sms protocol="0" address="555010002" date="1709287400000" type="1" subject="null" body="Cita mañana" toa="null" sc_toa="null" service_center="null" read="0" status="-1" locked="0" date_sent="0" sub_id="1" readable_date="" contact_name="(Unknown)" />
+  <sms protocol="0" address="+1555010002" date="1709287500000" type="3" subject="null" body="draft, never sent" toa="null" sc_toa="null" service_center="null" read="1" status="-1" locked="0" date_sent="0" sub_id="1" readable_date="" contact_name="(Unknown)" />
+  <mms date="1709288000000" ct_t="application/vnd.wap.multipart.related" msg_box="2" address="+1555010003" sub="null" read="1" m_id="x1" sub_id="1" text_only="0" readable_date="" contact_name="(Unknown)">
+    <parts>
+      <part seq="-1" ct="application/smil" name="null" chset="null" cd="null" fn="null" cid="&lt;smil&gt;" cl="smil.xml" ctt_s="null" ctt_t="null" text="&lt;smil&gt;&lt;/smil&gt;" />
+      <part seq="0" ct="text/plain" name="null" chset="106" cd="null" fn="null" cid="&lt;text_0&gt;" cl="text_0.txt" ctt_s="null" ctt_t="null" text="Look at this" />
+      <part seq="0" ct="image/png" name="../../evil.png" chset="null" cd="null" fn="null" cid="&lt;image_0&gt;" cl="../../evil.png" ctt_s="null" ctt_t="null" data="iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAAtklEQVR42u3ZsQ0AEBCGUZOIwgCGsX9vCyOc5gq8RH2J1335S+0jfGu28L16pwACBAgQIECAAAECBAhQAtDPnz+5AwgQIECAAAECBAgQIEAZQGJVzQMCBAgQIECAAAECBMgupuYBAQIECBAgQIAAAQJkFxOrgAABAgQIECBAgAABAmQXU/OAAAECBAgQIECAAAGyi6l5QIAAAQIECBAgQIAAAbKLqXlAgAABAgQIECBAgABdcmcDTg2P4Y+7oP4AAAAASUVORK5CYII=" />
+    </parts>
+    <addrs>
+      <addr address="+1555010003" type="151" charset="106" />
+      <addr address="insert-address-token" type="137" charset="106" />
+    </addrs>
+  </mms>
+  <mms date="1709289000000" ct_t="application/vnd.wap.multipart.related" msg_box="1" address="+1555010003" sub="null" read="1" m_id="x2" sub_id="1" text_only="1" readable_date="" contact_name="(Unknown)">
+    <parts><part seq="0" ct="text/plain" name="null" chset="106" cd="null" fn="null" cid="&lt;t&gt;" cl="t.txt" ctt_s="null" ctt_t="null" text="Nice!" /></parts>
+    <addrs><addr address="+1555010003" type="137" charset="106" /><addr address="+1555010099" type="151" charset="106" /></addrs>
+  </mms>
+  <mms date="1709289500000" ct_t="application/vnd.wap.multipart.related" msg_box="1" address="+1555010003~+1555010004" sub="null" read="1" m_id="x3" sub_id="1" text_only="1" readable_date="" contact_name="(Unknown)">
+    <parts><part seq="0" ct="text/plain" name="null" chset="106" cd="null" fn="null" cid="&lt;t&gt;" cl="t.txt" ctt_s="null" ctt_t="null" text="group chat" /></parts>
+    <addrs><addr address="+1555010004" type="137" charset="106" /></addrs>
+  </mms>
+</smses>

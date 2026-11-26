@@ -1,0 +1,15 @@
+{
+    "name": "librebackup.juujbyg",
+    "description": "Back up your phone, restore it, and bring messages, contacts and calendars from another phone",
+    "architecture": "all",
+    "title": "LibreBackup",
+    "hooks": {
+        "librebackup": {
+            "apparmor": "librebackup.apparmor",
+            "desktop": "librebackup.desktop"
+        }
+    },
+    "version": "0.2.2",
+    "maintainer": "juujbyg <147175691+juujbyg@users.noreply.github.com>",
+    "framework": "ubuntu-touch-24.04-1.x"
+}

@@ -1,0 +1,5 @@
+__pycache__/
+.superpowers/
+build/
+release/
+private/
